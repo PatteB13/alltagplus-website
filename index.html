@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlltagPlus – Support</title>
+<meta name="description" content="AlltagPlus – deine Alltagshelfer in einer App. Hilfe und Kontakt.">
+<style>
+  :root {
+    --bg: #faf9fd;
+    --card: #ffffff;
+    --text: #1a1b1f;
+    --muted: #5d5e66;
+    --line: #e3e2e8;
+    --accent: #005cba;
+    --soft: #d7e3ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121316;
+      --card: #1c1d21;
+      --text: #e3e2e6;
+      --muted: #a9aab3;
+      --line: #2f3036;
+      --accent: #abc7ff;
+      --soft: #22314d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  .hero { text-align: center; margin-bottom: 32px; }
+  .hero img { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+  h1 { font-size: 32px; margin: 16px 0 4px; }
+  .claim { color: var(--muted); margin: 0; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .card h2 { font-size: 20px; margin: 0 0 8px; }
+  .contact { background: var(--soft); border: none; }
+  .mail {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  h3 { font-size: 16px; margin: 16px 0 2px; }
+  p { margin: 0 0 8px; }
+  a { color: var(--accent); }
+  footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="App-Symbol von AlltagPlus">
+    <h1>AlltagPlus</h1>
+    <p class="claim">Einkauf, Rezepte, Kosten &amp; mehr – deine Alltagshelfer in einer App.</p>
+  </div>
+
+  <div class="card contact">
+    <h2>Hilfe &amp; Kontakt</h2>
+    <p>Du hast eine Frage, einen Fehler gefunden oder eine Idee für die App? Schreib mir gerne eine E-Mail.</p>
+    <a class="mail" href="mailto:p.bauer@myyahoo.com?subject=AlltagPlus">p.bauer@myyahoo.com</a>
+  </div>
+
+  <div class="card">
+    <h2>Häufige Fragen</h2>
+
+    <h3>Wo werden meine Daten gespeichert?</h3>
+    <p>Nur auf deinem iPhone. Es gibt kein Konto und keinen Server mit deinen Einträgen.</p>
+
+    <h3>Wie nehme ich meine Daten auf ein neues iPhone mit?</h3>
+    <p>
+      Tippe in der App oben rechts auf das Zahnrad und unter „Datensicherung“ auf „Sicherung erstellen“.
+      Lege die Datei z. B. in „Dateien“ oder iCloud Drive ab. Auf dem neuen iPhone wählst du an derselben
+      Stelle „Sicherung einlesen“ und dann die Datei.
+    </p>
+
+    <h3>Ich bekomme keine Erinnerungen.</h3>
+    <p>Prüfe in den iPhone-Einstellungen unter Mitteilungen → AlltagPlus, ob Mitteilungen erlaubt sind.</p>
+
+    <h3>Kann ich die Kacheln auf der Übersicht anders anordnen?</h3>
+    <p>Ja, tippe oben auf „Bearbeiten“. Dort kannst du Helfer hinzufügen, entfernen und verschieben.</p>
+  </div>
+
+  <footer>
+    <a href="datenschutz.html">Datenschutzerklärung</a>
+  </footer>
+</main>
+</body>
+</html>
